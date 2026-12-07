@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyApps/MyApps.csproj" />
+  <Project Path="Notepad/Notepad.csproj" Id="16bb7667-01fe-4937-a2e9-93b464013036" />
+  <Project Path="Paint/Paint.csproj" Id="281de2e7-269a-42ae-9c1d-cefe7b577541" />
+</Solution>
